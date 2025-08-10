@@ -12,7 +12,7 @@ rustup component add rustfmt --toolchain nightly
 
 ## 编译项目
 
-> TODO：使用makefile进行编译
+使用 Makefile 运行 `make build`。
 
 ## 代码贡献流程
 
