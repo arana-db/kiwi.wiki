@@ -49,10 +49,10 @@
     │
     └─→ Raft 层
           │
-          ├─→ KiwiLogStore (RaftLogStorage)
+          ├─→ LogStore (RaftLogStorage)
           │     └─→ 存储 Raft 日志到文件系统（与 C++ 版本一致）
           │
-          ├─→ KiwiStateMachine (RaftStateMachine)
+          ├─→ StateMachine (RaftStateMachine)
           │     └─→ 应用 Binlog 到 Storage
           │
           └─→ FlushEventListener
